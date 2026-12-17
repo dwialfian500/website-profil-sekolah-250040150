@@ -1,0 +1,82 @@
+{
+  "profil": {
+    "namaSekolah": "SMA Negeri Nusantara 1",
+    "tagline": "Berkarakter, Unggul dalam Sains dan Teknologi, Berwawasan Global",
+    "visi": "Mewujudkan peserta didik yang berakhlak mulia, kritis, kreatif, dan adaptif terhadap perkembangan zaman.",
+    "misi": [
+      "Menyelenggarakan pembelajaran aktif dan berbasis proyek.",
+      "Mengembangkan budaya literasi, riset, dan inovasi digital.",
+      "Membina karakter disiplin, kepedulian sosial, dan kepemimpinan."
+    ],
+    "kontak": {
+      "alamat": "Jl. Pendidikan No. 45, Denpasar, Bali",
+      "email": "info@sman-nusantara1.sch.id",
+      "telepon": "+62 361 234567",
+      "jamLayanan": "Senin - Jumat, 07.30 - 15.00 WITA"
+    }
+  },
+  "fasilitas": [
+    {
+      "id": "fas-1",
+      "nama": "Laboratorium Komputer & Jaringan",
+      "kategori": "Laboratorium",
+      "deskripsi": "Dilengkapi perangkat praktik pemrograman, basis data, dan simulasi jaringan.",
+      "gambar": "media/lab-komputer.jpg"
+    },
+    {
+      "id": "fas-2",
+      "nama": "Perpustakaan Digital",
+      "kategori": "Literasi",
+      "deskripsi": "Koleksi buku cetak dan e-book dengan ruang baca tenang serta akses referensi riset.",
+      "gambar": "media/perpustakaan-digital.jpg"
+    }
+  ],
+  "guru": [
+    {
+      "id": "guru-1",
+      "nama": "Drs. I Wayan Sudarma, M.Pd.",
+      "bidang": "Matematika & Sains",
+      "pengalaman": "14 tahun mengajar",
+      "foto": "media/guru-1.jpg"
+    },
+    {
+      "id": "guru-2",
+      "nama": "Ni Luh Putu Ayu Lestari, S.Kom.",
+      "bidang": "Informatika & Web",
+      "pengalaman": "8 tahun mengajar",
+      "foto": "media/guru-2.jpg"
+    }
+  ],
+  "prestasi": [
+    {
+      "id": "pres-1",
+      "judul": "Juara 1 Kompetisi Inovasi Sains Pelajar Tingkat Provinsi",
+      "tahun": "2026",
+      "tingkat": "Provinsi",
+      "deskripsi": "Tim siswa mengembangkan prototipe pemantauan lingkungan berbasis web."
+    },
+    {
+      "id": "pres-2",
+      "judul": "Juara 2 Lomba Debat & Literasi Digital Nasional",
+      "tahun": "2025",
+      "tingkat": "Nasional",
+      "deskripsi": "Menyoroti etika bermedia sosial dan keamanan informasi bagi pelajar."
+    }
+  ],
+  "galeri": [
+    {
+      "id": "gal-1",
+      "judul": "Kegiatan Praktikum Sains & Teknologi",
+      "kategori": "Akademik",
+      "gambar": "media/galeri-praktikum.jpg",
+      "keterangan": "Siswa mempresentasikan hasil proyek eksperimen di laboratorium."
+    },
+    {
+      "id": "gal-2",
+      "judul": "Pentas Seni & Budaya Sekolah",
+      "kategori": "Ekstrakurikuler",
+      "gambar": "media/galeri-seni.jpg",
+      "keterangan": "Penampilan seni tari dan musik tradisional oleh siswa."
+    }
+  ]
+}
